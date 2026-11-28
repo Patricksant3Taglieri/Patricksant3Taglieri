@@ -2,115 +2,147 @@
 <h1 align="center">Patrick Santana Taglieri</h1>
 
 <h3 align="center">
-  Tecnologia da Informação | Python | Dados | Back-end | IA
+  Technology | Data | Back-end Development | Artificial Intelligence
 </h3>
 
 <p align="center">
-  Estudante de Gestão de TI, desenvolvendo soluções e construindo minha carreira em tecnologia.
+  Transformando tecnologia, dados e inteligência artificial em soluções práticas.
 </p>
 
 <p align="center">
   <a href="https://github.com/patricksant3Taglieri">
-    <img src="https://img.shields.io/badge/GitHub-patricksant3Taglieri-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/patrick-santana-taglieri-4602a0274">
-    <img src="https://img.shields.io/badge/LinkedIn-Patrick%20Santana%20Taglieri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 Professional Profile
 
-Sou estudante de Gestão da Tecnologia da Informação na UNINOVE, com interesse em desenvolvimento de software, engenharia de dados e inteligência artificial.
+Profissional com experiência em processos administrativos, atendimento ao cliente e suporte operacional, com direcionamento para Tecnologia da Informação, desenvolvimento de sistemas, dados e inteligência artificial.
 
-Estou construindo minha base técnica por meio de estudos e projetos práticos, buscando transformar conhecimentos em soluções que resolvam problemas reais.
+Possuo interesse em conectar tecnologia às necessidades reais dos negócios, buscando desenvolver soluções que otimizem processos, organizem informações e contribuam para a tomada de decisões.
 
-Minha experiência profissional em atendimento e atividades administrativas também contribui para minha visão sobre processos, organização, comunicação e necessidades de negócio.
+Minha atuação e meus projetos envolvem conhecimentos e aplicações em:
 
-Atualmente, direciono meus estudos para:
-
-- Desenvolvimento Back-end com Python.
-- Banco de dados e linguagem SQL.
-- Engenharia e análise de dados.
-- Inteligência Artificial e IA generativa.
-- Desenvolvimento de APIs e sistemas.
-
-Meu objetivo é evoluir continuamente, desenvolver projetos relevantes e construir uma carreira sólida na área de tecnologia.
-
-## 🛠️ Tecnologias e ferramentas
-
-### Em aprendizado
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-</p>
-
-### Ferramentas
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
-</p>
-
-### Áreas de interesse
-
-<p>
-  <img src="https://img.shields.io/badge/Engenharia%20de%20Dados-1F6FEB?style=flat-square" alt="Engenharia de Dados"/>
-  <img src="https://img.shields.io/badge/Inteligência%20Artificial-6E40C9?style=flat-square" alt="Inteligência Artificial"/>
-  <img src="https://img.shields.io/badge/IA%20Generativa-412991?style=flat-square&logo=openai&logoColor=white" alt="IA Generativa"/>
-</p>
-
-## 🚀 Projetos
-
-Estou desenvolvendo projetos para aplicar os conhecimentos adquiridos durante meus estudos e construir um portfólio prático.
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| Sistema de Cadastro de Clientes | Cadastro de clientes, validação de informações e menu interativo. | Python |
-| API de Gerenciamento | Sistema para cadastrar, consultar e atualizar informações. | Python, FastAPI, SQL |
-| Análise de Dados | Exploração e análise de dados para gerar informações úteis. | Python, SQL |
-
-Os projetos serão publicados neste perfil conforme forem desenvolvidos e documentados.
-
-## 📚 Atualmente estudando
-
-- Fundamentos de Python e lógica de programação.
-- Programação Orientada a Objetos (POO).
+- Desenvolvimento e lógica de programação com Python.
 - Banco de dados relacionais e SQL.
-- Desenvolvimento de APIs com FastAPI.
-- Engenharia de Dados e fundamentos de Inteligência Artificial.
+- Desenvolvimento Back-end e construção de APIs.
+- Inteligência Artificial e IA Generativa.
+- Automação de processos e soluções digitais.
+- Análise de dados e inteligência de negócios.
+- Utilização de ferramentas tecnológicas para produtividade e inovação.
 
-## 🎯 Objetivo profissional
+## 🛠️ Technologies & Tools
 
-Construir uma carreira em tecnologia, conectando programação, dados e inteligência artificial para desenvolver soluções eficientes e gerar valor para empresas e pessoas.
+**Programming & Back-end**
 
-Acredito no aprendizado contínuo, na prática e na construção de uma base técnica sólida como pilares para o crescimento profissional.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
-## 📊 GitHub
+**Artificial Intelligence**
+
+<p>
+  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI_Tools-6E40C9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Automation-00897B?style=for-the-badge"/>
+</p>
+
+**Data & Business Intelligence**
+
+<p>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Data_Analysis-2563EB?style=for-the-badge"/>
+</p>
+
+**Development Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
+
+## 🤖 Artificial Intelligence & Innovation
+
+A inteligência artificial faz parte da minha abordagem para desenvolver soluções e explorar novas possibilidades tecnológicas.
+
+Tenho interesse e experiência prática na utilização de ferramentas de IA generativa para:
+
+- Apoio ao desenvolvimento de soluções digitais.
+- Criação e estruturação de projetos tecnológicos.
+- Automação e otimização de processos.
+- Desenvolvimento de ideias e protótipos.
+- Pesquisa, análise e organização de informações.
+- Aplicação de IA em produtos e serviços digitais.
+
+## 🚀 Featured Projects
+
+### BuildIA — AI Website Builder
+
+Projeto de uma plataforma voltada à criação de sites com inteligência artificial, buscando simplificar o desenvolvimento de presença digital para empresas e pequenos negócios.
+
+**Tecnologias e ferramentas:** IA Generativa, Lovable, Supabase e integração de serviços.
+
+### TECH SOLUTIONS — Customer Management
+
+Sistema de gerenciamento e cadastro de clientes, com validação de informações, estruturas condicionais e lógica de programação.
+
+**Tecnologia:** Python.
+
+### Data & Back-end Projects
+
+Projetos voltados à construção de APIs, integração com bancos de dados, manipulação de informações e desenvolvimento de soluções orientadas a dados.
+
+**Tecnologias:** Python, SQL e FastAPI.
+
+## 💡 Professional Skills
+
+- Visão analítica e orientação a resultados.
+- Organização e melhoria de processos.
+- Comunicação e relacionamento interpessoal.
+- Resolução de problemas.
+- Interesse em inovação e transformação digital.
+- Capacidade de aprendizado e adaptação tecnológica.
+- Conexão entre necessidades de negócio e soluções de tecnologia.
+
+## 🎯 Professional Direction
+
+Meu foco está na construção e evolução de soluções tecnológicas que integrem desenvolvimento de software, engenharia de dados e inteligência artificial.
+
+Busco aprofundar conhecimentos em arquitetura de sistemas, automação, processamento de dados e aplicações de IA, sempre considerando eficiência, escalabilidade e impacto nos negócios.
+
+Acredito que tecnologia vai além do código: envolve compreender problemas, identificar oportunidades e desenvolver soluções que gerem valor.
+
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=patricksant3Taglieri&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patricksant3Taglieri&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais utilizadas"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=patricksant3Taglieri&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patricksant3Taglieri&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br"/>
 </p>
 
-## 📫 Contato
+---
+
+## 📫 Connect with me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/patrick-santana-taglieri-4602a0274">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/patricksant3Taglieri">
-    <img src="https://img.shields.io/badge/GitHub-Meus%20projetos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 <p align="center">
-  <i>Aprendendo, desenvolvendo e evoluindo todos os dias.</i>
+  <i>Technology, intelligence and innovation building what comes next.</i>
 </p>
+
 
